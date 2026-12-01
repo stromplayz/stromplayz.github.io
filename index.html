@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://stromplayz.github.io/FocusCaseX/">
-<link rel="canonical" href="https://stromplayz.github.io/FocusCaseX/">
+<meta http-equiv="refresh" content="0; url=https://stromplayz.github.io/FocusCaseX-Main-Web/">
+<link rel="canonical" href="https://stromplayz.github.io/FocusCaseX-Main-Web/">
 <title>FocusCaseX</title>
 <script>
 (function () {
@@ -12,18 +12,20 @@
     var p = location.pathname;
     /* Legacy marketplace repo prefix first. */
     p = p.replace(/^\/FocusCaseX-Marketplace/, "");
-    /* Short user-domain paths map onto the project site. */
-    if (!/^\/FocusCaseX(\/|$)/.test(p)) p = "/FocusCaseX" + p;
+    /* Old /FocusCaseX paths and short user-domain paths all land on the
+       renamed project site. */
+    p = p.replace(/^\/FocusCaseX(?=\/|$)/, "/FocusCaseX-Main-Web");
+    if (!/^\/FocusCaseX-Main-Web(\/|$)/.test(p)) p = "/FocusCaseX-Main-Web" + p;
     location.replace(
       "https://stromplayz.github.io" + p + location.search + location.hash
     );
   } catch (e) {
-    location.replace("https://stromplayz.github.io/FocusCaseX/");
+    location.replace("https://stromplayz.github.io/FocusCaseX-Main-Web/");
   }
 })();
 </script>
 </head>
 <body style="font-family:system-ui,-apple-system,sans-serif;background:#05070c;color:#e8eefc;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px">
-<p>The FocusCaseX site lives at<br><a style="color:#2f7cff" href="https://stromplayz.github.io/FocusCaseX/">stromplayz.github.io/FocusCaseX</a> — redirecting…</p>
+<p>The FocusCaseX site lives at<br><a style="color:#2f7cff" href="https://stromplayz.github.io/FocusCaseX-Main-Web/">stromplayz.github.io/FocusCaseX-Main-Web</a> — redirecting…</p>
 </body>
 </html>

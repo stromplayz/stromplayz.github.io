@@ -9,13 +9,14 @@ bare "There isn't a GitHub Pages site here" 404.
 
 | Requested | Lands on |
 | --- | --- |
-| `/` | `/FocusCaseX/` |
-| `/marketplace/` | `/FocusCaseX/marketplace/` |
-| `/pricing/` | `/FocusCaseX/pricing/` |
-| `/FocusCaseX-Marketplace/...` | `/FocusCaseX/...` |
-| `/FocusCaseX/...` | unchanged (project site) |
+| `/` | `/FocusCaseX-Main-Web/` |
+| `/marketplace/` | `/FocusCaseX-Main-Web/marketplace/` |
+| `/pricing/` | `/FocusCaseX-Main-Web/pricing/` |
+| `/FocusCaseX-Marketplace/...` | `/FocusCaseX-Main-Web/...` |
+| `/FocusCaseX/...` | `/FocusCaseX-Main-Web/...` |
+| `/FocusCaseX-Main-Web/...` | unchanged (project site) |
 
 Official site and repo:
 
-- Site: https://stromplayz.github.io/FocusCaseX/
-- Repo: https://github.com/stromplayz/FocusCaseX
+- Site: https://stromplayz.github.io/FocusCaseX-Main-Web/
+- Repo: https://github.com/stromplayz/FocusCaseX-Main-Web
